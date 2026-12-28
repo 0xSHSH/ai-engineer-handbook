@@ -4,9 +4,9 @@
 
 **Can you cut a $3,000 inference bill to under $800 without dropping below the quality target?**
 
-Run the experiment, inspect what failed and contribute a test that the next engineer can use. Open the interactive edition in your browser. No sign-up, model key or GPU required.
+Run the experiment, inspect what failed and contribute a test that the next engineer can use. Read the guides directly on GitHub. No sign-up, model key or GPU required.
 
-[**Open the interactive handbook →**](https://ai-engineer-handbook-0xshsh.mirroredferry16.chatgpt.site/) · [**Start the mission**](https://ai-engineer-handbook-0xshsh.mirroredferry16.chatgpt.site/#lab) · [Read the first guide](https://ai-engineer-handbook-0xshsh.mirroredferry16.chatgpt.site/#docs/01_fundamentals.md) · [Contribute](CONTRIBUTING.md)
+[**Start reading →**](docs/01_fundamentals.md) · [**Try the cost challenge**](#the-2200-challenge) · [Contribute](CONTRIBUTING.md)
 
 [![Checks](https://github.com/0xSHSH/ai-engineer-handbook/actions/workflows/handbook.yml/badge.svg)](https://github.com/0xSHSH/ai-engineer-handbook/actions/workflows/handbook.yml)
 [![Contributors](https://img.shields.io/github/contributors/0xSHSH/ai-engineer-handbook)](https://github.com/0xSHSH/ai-engineer-handbook/graphs/contributors)
@@ -22,11 +22,11 @@ Run the experiment, inspect what failed and contribute a test that the next engi
 | 30 min | Practice a production design review | [Agent permissions](docs/production/04_agents.md) · [Release gates](docs/production/05_eval.md) |
 | 7 sessions | Build a project for your portfolio | [Launch plan](docs/production/06_launch.md) |
 
-<p><a href="https://ai-engineer-handbook-0xshsh.mirroredferry16.chatgpt.site/"><img width="77%" src="screens/home-1440.png" alt="Desktop handbook showing learning paths"> <img width="20%" src="screens/home-390.png" alt="Mobile light theme"></a></p>
+<p><img width="77%" src="screens/home-1440.png" alt="Desktop handbook showing learning paths"> <img width="20%" src="screens/home-390.png" alt="Mobile light theme"></p>
 
 ## The $2,200 challenge
 
-Open [Practice](https://ai-engineer-handbook-0xshsh.mirroredferry16.chatgpt.site/#lab) directly in your browser. Change one slider at a time and explain your choice before checking the hint. The quality score and prices are teaching assumptions. Use the separate calculator with your own rates for budgeting.
+Start with one million calls per month. Each uses 1,000 input and 200 output tokens. The main model costs $2 per million input tokens and $5 per million output tokens. The smaller model costs $0.10 and $0.50 respectively. Can you meet the budget by routing at most 80% of requests to the smaller model? [Run the Python lab](labs/replay.py) or check the worked solution below. The quality score and prices are teaching assumptions. Use the separate calculator with your own rates for budgeting.
 
 <details><summary>See the mission and one worked solution</summary>
 
