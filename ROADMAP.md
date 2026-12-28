@@ -1,3 +1,7 @@
+# Current roadmap
+
+Next priorities are a second reviewed translation, community incident replays and more model evaluation fixtures. [Contribute](CONTRIBUTING.md). The earlier roadmap below is historical.
+
 # 🗺️ Roadmap
 
 > Last updated: 30 July 2026

@@ -1,6 +1,6 @@
 # 9️⃣ Examples
 
-This folder contains **complete, runnable examples** for every major concept covered in the handbook.  Each example is a self‑contained mini‑project that can be cloned, executed, and inspected.
+Run [the replay lab](../../labs/replay.py) with Python 3.10+ for retrieval, cost and evaluation checks. The eight designs below are project briefs. The listed folders are suggested structures to implement.
 
 ## 9.1 Chatbot with RAG (`chatbot_rag/`)
 - `app.py` – FastAPI service implementing the RAG workflow (see 7.1).
@@ -36,4 +36,3 @@ This folder contains **complete, runnable examples** for every major concept cov
 ## 9.8 Startup MVP Blueprint (`startup_mvp/`)
 - Step‑by‑step guide with scripts to bootstrap an AI‑first startup, including Stripe integration, feature flags, and CI/CD.
 
-> **All examples are deliberately lightweight** – they use free‑tier services where possible (e.g., Qdrant Cloud, OpenAI trial).  Replace the placeholder API keys with your own before running.

@@ -1,0 +1,285 @@
+:root {
+  --bg: #101017;
+  --card: #1a1a25;
+  --ink: #f6f5fc;
+  --sub: #bcbacb;
+  --line: #343342;
+  --accent: #c4fa77;
+  color-scheme: dark;
+}
+.light {
+  --bg: #f8f8fb;
+  --card: white;
+  --ink: #1e1e2c;
+  --sub: #545268;
+  --line: #d7d5e3;
+  --accent: #5042be;
+  color-scheme: light;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  margin: 0 auto;
+  width: min(92%, 1180px);
+  font: 16px/1.65 system-ui;
+}
+header,
+footer,
+nav,
+.row,
+#bar,
+#filters {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+header,
+footer {
+  padding: 20px 0;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+footer {
+  margin-top: 60px;
+  border-top: 1px solid var(--line);
+}
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+header a {
+  color: var(--ink);
+  font-size: 14px;
+}
+.brand {
+  font-size: 19px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+}
+.brand b {
+  color: var(--accent);
+  font-size: 25px;
+}
+button,
+input,
+select,
+textarea,
+.cta {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--ink);
+  padding: 10px 14px;
+  font: inherit;
+  font-size: 14px;
+  max-width: 100%;
+}
+button,
+summary {
+  cursor: pointer;
+}
+button:hover,
+.card:hover,
+.paths a:hover {
+  border-color: var(--accent);
+}
+#bar {
+  margin: 22px 0;
+  justify-content: space-between;
+}
+#search {
+  width: min(100%, 480px);
+}
+footer,
+#progress,
+article p,
+.card span {
+  color: var(--sub);
+}
+.hero {
+  background: #17142b;
+  color: white;
+  border-radius: 22px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 55% 45%;
+  align-items: center;
+  border: 1px solid #40375d;
+}
+.hero div {
+  padding: 40px 0 40px 8%;
+  z-index: 1;
+}
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+small {
+  font: 600 12px monospace;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.hero small,
+.hero span,
+.hero a:not(.cta) {
+  color: #ceff83;
+}
+h1 {
+  font-size: clamp(42px, 6vw, 82px);
+  line-height: 1.02;
+  letter-spacing: -0.06em;
+  margin: 18px 0;
+}
+.hero p {
+  max-width: 440px;
+  font-size: 18px;
+  color: #d0cde5;
+}
+.cta,
+button[aria-pressed="true"] {
+  background: #ceff83;
+  color: #191926;
+  font-weight: 700;
+}
+.cta {
+  display: inline-block;
+  padding: 13px 20px;
+  margin: 8px 12px 8px 0;
+}
+.cards,
+.paths,
+#calc {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 18px;
+}
+.card,
+.paths a,
+.panel {
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 21px;
+  overflow-wrap: anywhere;
+}
+.paths small {
+  margin-right: 12px;
+}
+h2 {
+  margin: 32px 0 12px;
+  letter-spacing: -0.035em;
+}
+h3 {
+  line-height: 1.35;
+}
+article {
+  max-width: 800px;
+  margin: 36px auto;
+  overflow-wrap: anywhere;
+}
+article h1 {
+  font-size: clamp(36px, 5vw, 58px);
+}
+article .row,
+details {
+  margin: 18px 0;
+}
+pre,
+table {
+  overflow: auto;
+  display: block;
+  background: var(--card);
+  padding: 14px;
+  border-radius: 12px;
+}
+td,
+th {
+  padding: 10px;
+  border-bottom: 1px solid var(--line);
+  min-width: 120px;
+}
+label {
+  display: block;
+  margin: 14px 0;
+}
+article input,
+textarea,
+select {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  accent-color: #9472fd;
+}
+output {
+  float: right;
+}
+#bill {
+  color: var(--accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+#filters {
+  gap: 8px;
+}
+@media (max-width: 760px) {
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 4px;
+  }
+  header {
+    gap: 8px;
+  }
+  .brand {
+    font-size: 16px;
+  }
+  #theme {
+    padding: 7px;
+  }
+  .hero,
+  .cards,
+  .paths,
+  #calc {
+    grid-template-columns: 1fr;
+  }
+  .hero div {
+    padding: 24px;
+  }
+  .hero img {
+    height: 180px;
+    object-fit: contain;
+  }
+  .hero p {
+    font-size: 16px;
+  }
+  #bar {
+    gap: 4px;
+  }
+  #progress {
+    font-size: 13px;
+  }
+  .hero a {
+    display: inline-block;
+  }
+  #calc label {
+    margin: 0;
+  }
+  article {
+    margin: 22px auto;
+  }
+  .panel {
+    padding: 14px;
+  }
+}

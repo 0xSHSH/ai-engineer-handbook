@@ -1,266 +1,79 @@
-# AI Engineer Handbook 📚
+<img align="right" width="29%" src="studio/cover.svg" alt="A path through an isometric field of blocks">
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Docs](https://img.shields.io/badge/docs-30%20guides-blue)](docs)
-[![Interview Track](https://img.shields.io/badge/interview%20track-15%2F15%20complete-brightgreen)](docs/interviews/README.md)
-[![Last Updated](https://img.shields.io/badge/last%20updated-30%20Jul%202026-blue)](CHANGELOG.md)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)](CONTRIBUTING.md)
+# AI Engineer Handbook
 
----
+**Can you cut a $3,000 inference bill to under $800 without dropping below the quality target?**
 
-## 🎯 Vision
+Run the experiment, inspect what failed and contribute a test that the next engineer can use. Learn online through Markdown or download the interactive edition. No sign-up, model key or GPU required.
 
-The **AI Engineer Handbook** is a single-source, production-ready knowledge base for anyone who wants to understand, build, operate, and get *hired* to work on AI-powered software. It's written for:
+[**Download the offline handbook**](https://github.com/0xSHSH/ai-engineer-handbook/releases/download/v2.0.0/Handbook.zip) · [Start reading](docs/01_fundamentals.md) · [Contribute](CONTRIBUTING.md)
 
-- **Beginners** who have never touched an LLM before.
-- **Mid-level engineers** looking for best-practice patterns and production trade-offs.
-- **Job seekers** preparing for AI engineering interviews — technical, ML/DL/LLM depth, system design, and the hiring process itself.
-- **Senior architects** needing a fast reference for model selection, prompt engineering, and deployment.
+[![Checks](https://github.com/0xSHSH/ai-engineer-handbook/actions/workflows/handbook.yml/badge.svg)](https://github.com/0xSHSH/ai-engineer-handbook/actions/workflows/handbook.yml)
+[![Contributors](https://img.shields.io/github/contributors/0xSHSH/ai-engineer-handbook)](https://github.com/0xSHSH/ai-engineer-handbook/graphs/contributors)
+[![MIT](https://img.shields.io/badge/license-MIT-bcff74)](LICENSE)
 
-After working through the handbook you'll be able to:
-1. Explain what an AI assistant is and how it works internally.
-2. Choose the right model for a given task and justify the trade-off.
-3. Write high-quality prompts and avoid common failure modes.
-4. Build end-to-end AI applications — chatbots, RAG systems, agents.
-5. Deploy, monitor, and maintain AI services at production scale.
-6. Walk into an AI engineering interview loop — technical, ML/LLM, system design, behavioral — prepared.
+## Choose a first session
 
-> 💡 **New here?** Start with [`docs/01_fundamentals.md`](docs/01_fundamentals.md) if you're learning the concepts, or jump straight to the [Interview Handbook](docs/interviews/README.md) if you're prepping for a role.
+| Time | Goal | Start |
+| --- | --- | --- |
+| 5 min | See how a chatbot made a costly promise | [Failure museum](docs/production/01_incidents.md) |
+| 10 min | Reproduce a retrieval bug without an LLM | [Retrieval exercise](docs/production/03_retrieval.md) |
+| 20 min | Scope a campus FAQ on a ₹500 budget | [English](docs/production/02_budget.md) · [हिन्दी](docs/hi/01_budget.md) |
+| 30 min | Practice a production design review | [Agent permissions](docs/production/04_agents.md) · [Release gates](docs/production/05_eval.md) |
+| 7 sessions | Build a project for your portfolio | [Launch plan](docs/production/06_launch.md) |
 
----
+<p><img width="77%" src="screens/home-1440.png" alt="Desktop handbook showing learning paths"> <img width="20%" src="screens/home-390.png" alt="Mobile light theme"></p>
 
-## ✨ Features
+## The $2,200 challenge
 
-- **11 core handbook chapters** covering AI fundamentals through production workflows
-- **15-document interview track** — Python/CS fundamentals, ML, DL, LLMs, AI agents, system design, DSA, SQL, APIs, cloud, DevOps, company-specific prep, and hiring/negotiation
-- **Reusable templates** for READMEs, API docs, system design docs, bug reports, and feature requests
-- **Mermaid diagrams** embedded directly in markdown — render natively on GitHub, no extra tooling
-- **Fully cross-linked** — every document links to what to read next
-- **Pure Markdown** — works as a GitHub Pages site, an internal wiki import, or just browsing the repo directly
+Extract **Handbook.zip**, keep the files together and open **index.html**. Choose **Practice**. Change one slider at a time and explain your choice before checking the hint. The quality score and prices are teaching assumptions. Use the separate calculator with your own rates for budgeting.
 
----
+<details><summary>See the mission and one worked solution</summary>
 
-## 🏗️ Architecture
+![Cost and quality mission](screens/mission-1440.png)
 
-This repository is documentation, not a running service — "architecture" here means how content is organized so it stays navigable as it grows.
+One million monthly calls at 1,000 input and 200 output tokens each cost $3,000 using the example rates. Route 800,000 simpler calls to a smaller model at $0.0002 each. The remaining 200,000 cost $600. That gives **$760**, a saving of $2,240. A real rollout would require routing accuracy tests, representative quality checks and latency measurements.
 
-```mermaid
-flowchart TD
-    A[README.md — entry point] --> B[docs/ — core handbook]
-    A --> C[docs/interviews/ — interview track]
-    A --> D[docs/08_templates/ — reusable templates]
-    A --> E[docs/09_examples/ — worked examples]
-    A --> F[diagrams/ — shared Mermaid diagrams]
-    B --> G[01 Fundamentals → 07 Workflows → 10 FAQ → 11 Resources]
-    C --> H[01–02 Getting Hired]
-    C --> I[03, 09–13 Core Technical]
-    C --> J[04–07 AI/ML Depth]
-    C --> K[08 System Design]
-    C --> L[14–15 Company & Offer Prep]
-```
+</details>
 
-See the full navigation flow in [`diagrams/handbook_overview.mmd`](diagrams/handbook_overview.mmd).
+**Try a counterexample.** In the retrieval playground, type “return window”. The expired policy wins. Why might adding more context make this worse? [Inspect the evidence](docs/production/03_retrieval.md).
 
----
+## Reading map
 
-## 📂 Folder Structure
+- **Foundations** · [AI basics](docs/01_fundamentals.md) · [Assistants](docs/02_assistant_guide.md) · [Capabilities](docs/03_capability_guide.md) · [Models](docs/04_model_guide.md) · [Prompting](docs/05_prompt_engineering.md)
+- **Build** · [Engineering roadmap](docs/06_engineering_roadmap.md) · [Workflows](docs/07_workflows.md) · [Templates](docs/08_templates/README.md) · [Project briefs](docs/09_examples/README.md) · [Image generation](docs/image-generation/AI_Image_Generation_Handbook.md)
+- **Get hired** · [15 interview guides](docs/interviews/README.md) · [Python](docs/interviews/03_technical_python.md) · [System design](docs/interviews/08_system_design.md) · [SQL](docs/interviews/10_sql_guide.md)
+- **Reference** · [FAQ](docs/10_faq.md) · [Resources](docs/11_resources.md) · [Roadmap](ROADMAP.md)
 
-```
-ai-engineer-handbook/
-├─ README.md                     # This file
-├─ ROADMAP.md                    # Repository content roadmap
-├─ PROGRESS.md                   # Current completion status
-├─ CHANGELOG.md                  # Version history
-├─ CONTRIBUTING.md               # Contribution guide
-├─ LICENSE                       # MIT
-├─ docs/
-│   ├─ 01_fundamentals.md
-│   ├─ 02_assistant_guide.md
-│   ├─ 03_capability_guide.md
-│   ├─ 04_model_guide.md
-│   ├─ 05_prompt_engineering.md
-│   ├─ 06_engineering_roadmap.md
-│   ├─ 07_workflows.md
-│   ├─ 08_templates/             # README, API, system design, bug/feature templates
-│   ├─ 09_examples/              # Worked examples (chatbot, RAG, coding assistant)
-│   ├─ 10_faq.md
-│   ├─ 11_resources.md
-│   ├─ image-generation/         # AI image generation handbook
-│   └─ interviews/               # 🎤 Interview Handbook — 15 documents
-│       ├─ README.md
-│       ├─ 01_resume_preparation.md
-│       ├─ 02_hr_behavioral.md
-│       ├─ 03_technical_python.md
-│       ├─ 04_ml_interview.md
-│       ├─ 05_dl_interview.md
-│       ├─ 06_llm_interview.md
-│       ├─ 07_ai_agents.md
-│       ├─ 08_system_design.md
-│       ├─ 09_coding_interview.md
-│       ├─ 10_sql_guide.md
-│       ├─ 11_api_guide.md
-│       ├─ 12_cloud_guide.md
-│       ├─ 13_devops_guide.md
-│       ├─ 14_company_preparation.md
-│       └─ 15_hiring_preparation.md
-├─ diagrams/                     # Shared Mermaid diagrams
-│   ├─ handbook_overview.mmd
-│   └─ fundamentals.mmd
-└─ .github/
-    └─ ISSUE_TEMPLATE/
-        ├─ bug_report.md
-        └─ feature_request.md
-```
+Use Ctrl or Cmd + K to search the offline reader. Bookmarks, progress and theme use browser storage when available. Private browsing, changing the folder or clearing site data may reset them. Source links and GitHub editing require internet access. Mermaid diagrams appear as text in the offline reader.
 
-> All documentation is pure Markdown with Mermaid diagrams where visualization helps. Ready to use as a GitHub Pages site (`/docs`) or import into an internal wiki.
+## Community gallery
 
----
+| Lab | What to change | Evidence |
+| --- | --- | --- |
+| [Replay lab](labs/replay.py) | Add a synonym or change the effective date | Three Python checks with no external dependencies |
+| [Cost mission](studio/engine.js) | Propose a different quality penalty | [Reproducible scenarios](studio/test.cjs) |
 
-## 🧰 Tech Stack
+**First pull request?** [Pick a 15-minute task](CONTRIBUTING.md#your-first-15-minutes), [submit an incident](https://github.com/0xSHSH/ai-engineer-handbook/issues/new?template=incident.md) or [propose a translation](https://github.com/0xSHSH/ai-engineer-handbook/issues/new?template=first.md). The Contribute tab rotates through four challenges weekly. The project welcomes corrections and test cases as much as new chapters.
 
-This is a documentation repository — the "stack" is intentionally minimal so it's easy to fork, read, and contribute to without any build step:
+## Build and verify
 
-| Layer | Choice | Why |
-|---|---|---|
-| Content format | Markdown (`.md`) | Renders natively on GitHub/GitLab, zero build step, diffable in PRs |
-| Diagrams | Mermaid (`.mmd`, inline fences) | Renders directly in GitHub markdown, no external image assets to keep in sync |
-| Optional publishing | GitHub Pages / MkDocs / Docusaurus | The `docs/` layout is compatible with common static-site generators if you want a browsable site |
-| CI (optional) | GitHub Actions | Suggested for link-checking and markdown linting — see [Development Workflow](#-development-workflow) |
+Use Python 3.12 and Node.js 24 from the repository root.
 
----
+~~~sh
+python labs/replay.py
+node --test studio/test.cjs
+python -m pip install -r studio/requirements.txt
+python studio/build.py
+python -m pip install playwright
+python -m playwright install chromium
+python studio/browser.py
+~~~
 
-## 🚀 Installation & Setup
+Open dist/index.html locally or serve the dist directory from a static host. The build checks relative file targets in rendered guide links. Browser tests check the reader, mission and mobile layout. External sources and factual claims still need human review.
 
-No build step is required to read the handbook — browse it directly on GitHub. To work on it locally:
+## Support the handbook
 
-```bash
-# Clone the repository
-git clone https://github.com/yourusername/ai-engineer-handbook.git
-cd ai-engineer-handbook
+Star the repository, review an exercise or share a reproducible failure. [Meet the contributors](https://github.com/0xSHSH/ai-engineer-handbook/graphs/contributors).
 
-# (Optional) install a markdown linter for contribution checks
-npm install -g markdownlint-cli
-
-# (Optional) install a link checker
-npm install -g markdown-link-check
-```
-
-### Environment Variables
-None required — this repository has no runtime configuration. If you add tooling (a static-site generator, a search index, a CI link-checker), document any required environment variables here as they're introduced.
-
-### Running Locally
-```bash
-# Lint all markdown files
-markdownlint '**/*.md' --ignore node_modules
-
-# Check for broken internal/external links
-find . -name "*.md" -not -path "./node_modules/*" | xargs -I{} markdown-link-check {}
-
-# Preview with any Markdown viewer, or serve with a static-site generator, e.g.:
-pip install mkdocs
-mkdocs serve   # if you've added an mkdocs.yml
-```
-
-### Production Deployment
-If you choose to publish this as a site rather than a browsable repo:
-1. **GitHub Pages**: enable Pages in repo settings, pointing at `/docs` or a `gh-pages` branch built via Actions.
-2. **MkDocs/Docusaurus**: add the relevant config file at the repo root, point its docs root at `docs/`, and deploy the generated static site to your host of choice (Netlify, Vercel, GitHub Pages).
-3. **Internal wiki**: most wiki tools (Confluence, Notion, GitBook) support bulk Markdown import — the relative links throughout this repo use standard Markdown link syntax and should translate cleanly.
-
----
-
-## 🔄 Development Workflow
-
-```mermaid
-flowchart LR
-    A[Open an issue] --> B[Discuss scope]
-    B --> C[Fork & branch]
-    C --> D[Write / edit content]
-    D --> E[Update nav tables + CHANGELOG]
-    E --> F[Open PR]
-    F --> G[Review]
-    G --> H[Merge]
-```
-
-See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the full guide, including style conventions and PR expectations.
-
----
-
-## 📖 Quick Navigation
-
-| Section | Path | Description |
-|---|---|---|
-| **1️⃣ AI Fundamentals** | [`docs/01_fundamentals.md`](docs/01_fundamentals.md) | Core concepts — AI, LLMs, Transformers, Tokens, Embeddings, Vector DBs, RAG, Fine-tuning, Agents, MCP, Function calling, Context windows, Memory |
-| **2️⃣ AI Assistant Guide** | [`docs/02_assistant_guide.md`](docs/02_assistant_guide.md) | What an assistant is, how it works, strengths, limitations, hallucinations, memory, tool usage, best practices |
-| **3️⃣ Capability Guide** | [`docs/03_capability_guide.md`](docs/03_capability_guide.md) | Practical examples for programming, web, mobile, DevOps, security, data science, robotics |
-| **4️⃣ Model Guide** | [`docs/04_model_guide.md`](docs/04_model_guide.md) | Model families, trade-offs, cost vs performance, when to use which |
-| **5️⃣ Prompt Engineering** | [`docs/05_prompt_engineering.md`](docs/05_prompt_engineering.md) | Prompt levels, chain-of-thought, structured prompts, JSON/XML, system/role prompts, few-shot, optimization |
-| **6️⃣ Engineering Roadmap** | [`docs/06_engineering_roadmap.md`](docs/06_engineering_roadmap.md) | Step-by-step learning path from Python basics to production AI systems |
-| **7️⃣ Workflows** | [`docs/07_workflows.md`](docs/07_workflows.md) | End-to-end pipelines for chatbots, agents, RAG, SaaS MVPs, hackathon projects |
-| **8️⃣ Templates** | [`docs/08_templates/`](docs/08_templates/README.md) | Reusable markdown templates for READMEs, API docs, system designs, bug reports, feature requests |
-| **9️⃣ Examples** | [`docs/09_examples/`](docs/09_examples/README.md) | Worked examples for chatbots, RAG, and coding assistants |
-| **🔟 FAQ** | [`docs/10_faq.md`](docs/10_faq.md) | Practical Q&A |
-| **📚 Resources** | [`docs/11_resources.md`](docs/11_resources.md) | Curated books, papers, courses, repos |
-| **🖼️ Image Generation** | [`docs/image-generation/`](docs/image-generation/AI_Image_Generation_Handbook.md) | AI image generation concepts and workflows |
-| **🎤 Interview Handbook** | [`docs/interviews/`](docs/interviews/README.md) | 15-document track: resume, behavioral, Python, ML, DL, LLM, agents, system design, DSA, SQL, APIs, cloud, DevOps, company prep, hiring |
-
-### 🎤 Interview Handbook — Full Table
-| # | Document | Covers |
-|---|---|---|
-| 1 | [Resume Preparation](docs/interviews/01_resume_preparation.md) | ATS mechanics, GitHub/LinkedIn/portfolio optimization |
-| 2 | [HR & Behavioral](docs/interviews/02_hr_behavioral.md) | STAR method, common questions with model answers |
-| 3 | [Technical / Python](docs/interviews/03_technical_python.md) | OOP, SOLID, decorators, concurrency, memory management |
-| 4 | [ML Interview](docs/interviews/04_ml_interview.md) | Classical ML, ensembles, evaluation metrics |
-| 5 | [DL Interview](docs/interviews/05_dl_interview.md) | CNN/RNN/LSTM, transformers, attention, optimization |
-| 6 | [LLM Interview](docs/interviews/06_llm_interview.md) | RAG, fine-tuning/LoRA/QLoRA, inference, hallucination |
-| 7 | [AI Agents](docs/interviews/07_ai_agents.md) | Agent architectures, tool calling, MCP, multi-agent frameworks |
-| 8 | [System Design](docs/interviews/08_system_design.md) | Building blocks + worked designs (chat product, RAG, Uber, YouTube...) |
-| 9 | [Coding Interview](docs/interviews/09_coding_interview.md) | DSA patterns with code, Blind-75-style practice set |
-| 10 | [SQL Guide](docs/interviews/10_sql_guide.md) | Joins, indexes, transactions, window functions |
-| 11 | [API Guide](docs/interviews/11_api_guide.md) | REST, GraphQL, auth, rate limiting, versioning |
-| 12 | [Cloud Guide](docs/interviews/12_cloud_guide.md) | AWS/Azure/GCP, IAM, networking, containers |
-| 13 | [DevOps Guide](docs/interviews/13_devops_guide.md) | Docker, Kubernetes, CI/CD, Terraform |
-| 14 | [Company Preparation](docs/interviews/14_company_preparation.md) | Process patterns: frontier AI labs, big tech, startups |
-| 15 | [Hiring Preparation](docs/interviews/15_hiring_preparation.md) | Portfolio, networking, salary negotiation, offer comparison |
-
----
-
-## 📊 Current Progress
-
-```
-Core Handbook          ██████████████████████████████ 100%
-Interview Track (15/15) ██████████████████████████████ 100%
-Templates & Examples    ████████████████████████████░░  95%
-```
-
-See [`PROGRESS.md`](PROGRESS.md) for the full per-file breakdown and known gaps.
-
-## 🗺️ Roadmap
-
-- ✅ **v2.0 (July 2026)**: Full interview track (15 docs), repo documentation (ROADMAP/PROGRESS/CHANGELOG), README rewrite
-- 🚧 **In progress**: Expanded worked examples under `docs/09_examples/`
-- 📋 **Planned**: Company-specific question banks, downloadable PDF build, community mock-interview question bank
-
-Full detail in [`ROADMAP.md`](ROADMAP.md).
-
----
-
-## 🛠️ Contributing
-
-Contributions are welcome — fixes, new examples, expanded guides, or entirely new sections. Read [`CONTRIBUTING.md`](CONTRIBUTING.md) for:
-- How to propose and submit changes
-- Style conventions for new documents
-- Issue templates for [bug reports](.github/ISSUE_TEMPLATE/bug_report.md) and [feature requests](.github/ISSUE_TEMPLATE/feature_request.md)
-
----
-
-## 📜 License
-
-[MIT](LICENSE) © 2026 AI Engineer Handbook contributors.
-
-## 📬 Contact
-
-Open an [issue](.github/ISSUE_TEMPLATE) for questions, corrections, or suggestions — that's the fastest way to reach the maintainers and keeps the discussion visible for others with the same question.
-
----
-*Last updated 30 July 2026 · See [`CHANGELOG.md`](CHANGELOG.md) for full version history.*
+Maintained by **Shanmukh Sharma** · [MIT license](LICENSE) · [Changelog](CHANGELOG.md)

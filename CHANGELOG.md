@@ -1,3 +1,7 @@
+# Edition 2.0
+
+The offline reader adds six production guides, a Hindi budget exercise, cost and retrieval experiments, four incident questions and a Python replay lab. Older entries below describe earlier editions.
+
 # 📝 Changelog
 
 All notable changes to this repository are documented here. Format loosely follows [Keep a Changelog](https://keepachangelog.com/).

@@ -1,3 +1,5 @@
+Current edition counts are generated from the docs directory at build time. The following is a historical snapshot.
+
 # 📊 Progress
 
 > Last updated: 30 July 2026 · Overall completion: **100%** of planned v2.0 scope

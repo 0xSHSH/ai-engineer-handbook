@@ -47,3 +47,24 @@ Use the appropriate template under [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEM
 
 ---
 *Part of the [AI Engineer Handbook](README.md).*
+
+## Your first 15 minutes
+
+| Start here | Small task | Check |
+| --- | --- | --- |
+| [Hindi brief](docs/hi/01_budget.md) | Translate a second exercise with a native reviewer | Recalculate the budget independently |
+| [Replay lab](labs/replay.py) | Add one boundary-day example | Run python labs/replay.py |
+| [Cost mission](studio/test.cjs) | Add an input boundary test | Run node --test studio/test.cjs |
+| [Failure museum](docs/production/01_incidents.md) | Cite a primary source or propose a synthetic replay | Separate observation from speculation |
+
+Use the First contribution issue form to coordinate. Maintainers can apply the good first issue label after confirming scope. Open a PR against master. No paid accounts required.
+
+## Community gallery and translations
+
+For a gallery entry, add a short guide under docs/production and link a reproducible example in labs/. Include expected output, costs, license and a synthetic test case. Add a link in the gallery section of the README. Ask before adding new dependencies.
+
+For translations, create docs/LANGUAGE/SLUG.md, use a language code and link back to the English guide. Add the language name in studio/build.py and request review by a fluent speaker. Preserve source credits. Guides are indexed automatically. Avoid raw HTML. Use relative Markdown links.
+
+## Support and editorial policy
+
+The handbook is free. Sponsorship cannot buy a ranking or a recommendation. Disclose financial relationships in any proposed review. List supporters publicly only with their explicit consent. Use the GitHub contributors graph for code and documentation credit.
