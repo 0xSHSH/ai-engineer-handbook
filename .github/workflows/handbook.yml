@@ -29,6 +29,19 @@ jobs:
           name: site
           path: dist
           if-no-files-found: error
+  public-reader:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python -m pip install playwright
+          playwright install chromium
+          python studio/browser.py
+        env:
+          HANDBOOK_URL: https://ai-engineer-handbook-0xshsh.mirroredferry16.chatgpt.site/
   release:
     needs: checks
     if: github.ref == 'refs/heads/master' && github.event.head_commit.message == 'Publish Handbook 2.0'

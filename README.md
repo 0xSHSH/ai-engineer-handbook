@@ -4,9 +4,9 @@
 
 **Can you cut a $3,000 inference bill to under $800 without dropping below the quality target?**
 
-Run the experiment, inspect what failed and contribute a test that the next engineer can use. Learn online through Markdown or download the interactive edition. No sign-up, model key or GPU required.
+Run the experiment, inspect what failed and contribute a test that the next engineer can use. Open the interactive edition in your browser. No sign-up, model key or GPU required.
 
-[**Download the offline handbook**](https://github.com/0xSHSH/ai-engineer-handbook/releases/download/v2.0.0/Handbook.zip) · [Start reading](docs/01_fundamentals.md) · [Contribute](CONTRIBUTING.md)
+[**Open the interactive handbook →**](https://ai-engineer-handbook-0xshsh.mirroredferry16.chatgpt.site/) · [**Start the mission**](https://ai-engineer-handbook-0xshsh.mirroredferry16.chatgpt.site/#lab) · [Read the first guide](https://ai-engineer-handbook-0xshsh.mirroredferry16.chatgpt.site/#docs/01_fundamentals.md) · [Contribute](CONTRIBUTING.md)
 
 [![Checks](https://github.com/0xSHSH/ai-engineer-handbook/actions/workflows/handbook.yml/badge.svg)](https://github.com/0xSHSH/ai-engineer-handbook/actions/workflows/handbook.yml)
 [![Contributors](https://img.shields.io/github/contributors/0xSHSH/ai-engineer-handbook)](https://github.com/0xSHSH/ai-engineer-handbook/graphs/contributors)
@@ -22,11 +22,11 @@ Run the experiment, inspect what failed and contribute a test that the next engi
 | 30 min | Practice a production design review | [Agent permissions](docs/production/04_agents.md) · [Release gates](docs/production/05_eval.md) |
 | 7 sessions | Build a project for your portfolio | [Launch plan](docs/production/06_launch.md) |
 
-<p><img width="77%" src="screens/home-1440.png" alt="Desktop handbook showing learning paths"> <img width="20%" src="screens/home-390.png" alt="Mobile light theme"></p>
+<p><a href="https://ai-engineer-handbook-0xshsh.mirroredferry16.chatgpt.site/"><img width="77%" src="screens/home-1440.png" alt="Desktop handbook showing learning paths"> <img width="20%" src="screens/home-390.png" alt="Mobile light theme"></a></p>
 
 ## The $2,200 challenge
 
-Extract **Handbook.zip**, keep the files together and open **index.html**. Choose **Practice**. Change one slider at a time and explain your choice before checking the hint. The quality score and prices are teaching assumptions. Use the separate calculator with your own rates for budgeting.
+Open [Practice](https://ai-engineer-handbook-0xshsh.mirroredferry16.chatgpt.site/#lab) directly in your browser. Change one slider at a time and explain your choice before checking the hint. The quality score and prices are teaching assumptions. Use the separate calculator with your own rates for budgeting.
 
 <details><summary>See the mission and one worked solution</summary>
 
@@ -55,6 +55,10 @@ Use Ctrl or Cmd + K to search the offline reader. Bookmarks, progress and theme 
 | [Cost mission](studio/engine.js) | Propose a different quality penalty | [Reproducible scenarios](studio/test.cjs) |
 
 **First pull request?** [Pick a 15-minute task](CONTRIBUTING.md#your-first-15-minutes), [submit an incident](https://github.com/0xSHSH/ai-engineer-handbook/issues/new?template=incident.md) or [propose a translation](https://github.com/0xSHSH/ai-engineer-handbook/issues/new?template=first.md). The Contribute tab rotates through four challenges weekly. The project welcomes corrections and test cases as much as new chapters.
+
+## Optional offline edition
+
+[Download ZIP for offline use](https://github.com/0xSHSH/ai-engineer-handbook/releases/download/v2.0.0/Handbook.zip). Extract all files together and open index.html.
 
 ## Build and verify
 

@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
 
@@ -9,7 +10,12 @@ with sync_playwright() as pw:
         errors = []
         p.on("pageerror", lambda e:errors.append(str(e)))
         p.set_default_timeout(6000)
-        p.goto(Path("dist/index.html").resolve().as_uri())
+        url = os.getenv("HANDBOOK_URL")
+        p.goto(url or Path("dist/index.html").resolve().as_uri())
+        if url:
+            p.goto(url+"#lab")
+            p.locator("#bill").wait_for()
+            p.goto(url+"#home")
         p.locator(".card").first.wait_for()
         assert p.locator(".card").count() >= 40
         if w == 390:
