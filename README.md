@@ -81,3 +81,10 @@ Open dist/index.html locally or serve the dist directory from a static host. The
 Star the repository, review an exercise or share a reproducible failure. [Meet the contributors](https://github.com/0xSHSH/ai-engineer-handbook/graphs/contributors).
 
 Maintained by **Shanmukh Sharma** · [MIT license](LICENSE) · [Changelog](CHANGELOG.md)
+
+
+---
+
+If you found this repository useful, you can support [Shanmukh Sharma’s open-source work](https://buymeacoffee.com/shanmukhsharma).
+
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/shanmukhsharma)
